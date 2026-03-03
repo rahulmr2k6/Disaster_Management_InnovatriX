@@ -1,0 +1,45 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model Report {
+  id              Int      @id @default(autoincrement())
+  citizenId       String   // Telegram Chat ID
+  issueType       String
+  latitude        Float?
+  longitude       Float?
+  description     String?
+  peopleAffected  Int?
+  severity        String   @default("PENDING") // CRITICAL, HIGH, MEDIUM, LOW, PENDING
+  status          String   @default("PENDING") // PENDING, ASSIGNED, RESOLVED
+  geminiAnalysis  String?
+  assignedVolId   Int?
+  assignedVol     Volunteer? @relation(fields: [assignedVolId], references: [id])
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Volunteer {
+  id              Int      @id @default(autoincrement())
+  telegramId      String   @unique
+  name            String
+  skills          String   // Comma separated. 'Medical,Rescue,Logistics'
+  latitude        Float?
+  longitude       Float?
+  isAvailable     Boolean  @default(true)
+  reports         Report[]
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Authority {
+  id              Int      @id @default(autoincrement())
+  username        String   @unique
+  password        String
+  role            String   @default("OFFICIAL")
+}

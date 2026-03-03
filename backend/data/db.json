@@ -1,0 +1,146 @@
+{
+  "reports": [
+    {
+      "citizenId": "7292994276",
+      "issueType": "🚨 Trapped in flood",
+      "latitude": 12.843867,
+      "longitude": 80.154457,
+      "description": "Upto chest",
+      "severity": "MEDIUM",
+      "status": "ASSIGNED",
+      "id": "1772479675276",
+      "createdAt": "2026-03-02T19:27:55.276Z",
+      "geminiAnalysis": "Failed to analyze via AI. Defaulted to MEDIUM priority.",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "🏚 House collapse",
+      "latitude": 12.843907,
+      "longitude": 80.154397,
+      "description": "Building collapsed",
+      "severity": "MEDIUM",
+      "status": "ASSIGNED",
+      "id": "1772483021154",
+      "createdAt": "2026-03-02T20:23:41.154Z",
+      "geminiAnalysis": "Failed to analyze via AI. Defaulted to MEDIUM priority.",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "⚡ Power outage",
+      "latitude": 12.84365,
+      "longitude": 80.154478,
+      "description": "No power",
+      "severity": "MEDIUM",
+      "status": "ASSIGNED",
+      "id": "1772485900759",
+      "createdAt": "2026-03-02T21:11:40.759Z",
+      "geminiAnalysis": "Failed to analyze via AI. Defaulted to MEDIUM priority.",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "🚨 Trapped in flood",
+      "latitude": 12.843847,
+      "longitude": 80.154443,
+      "description": "Building collapsed, people inside",
+      "severity": "MEDIUM",
+      "status": "ASSIGNED",
+      "id": "1772493556256",
+      "createdAt": "2026-03-02T23:19:16.256Z",
+      "geminiAnalysis": "Failed to analyze via AI. Make sure Ollama is running (`ollama run llama3`). Defaulted to MEDIUM priority.",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "🚨 Trapped in flood",
+      "latitude": 12.843814,
+      "longitude": 80.154449,
+      "description": "Need immediate medical help",
+      "severity": "MEDIUM",
+      "status": "ASSIGNED",
+      "id": "1772494434210",
+      "createdAt": "2026-03-02T23:33:54.210Z",
+      "geminiAnalysis": "Failed to analyze via AI. Make sure Ollama is running (`ollama run llama3`). Defaulted to MEDIUM priority.",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "🏥 Medical emergency",
+      "latitude": 12.843795,
+      "longitude": 80.154435,
+      "description": "Need immediate medical help",
+      "severity": "HIGH",
+      "status": "ASSIGNED",
+      "geminiAnalysis": "The report explicitly states 'Need immediate medical help,' indicating a time-sensitive situation where prompt medical attention is crucial. Paramedics/EMS are immediately required.",
+      "id": "1772496322019",
+      "createdAt": "2026-03-03T00:05:22.019Z",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "🚨 Trapped in flood",
+      "latitude": 12.843872,
+      "longitude": 80.154386,
+      "description": "Power lines down, dangerous",
+      "severity": "CRITICAL",
+      "status": "ASSIGNED",
+      "geminiAnalysis": "Individuals are trapped in a flood, which is a life-threatening emergency. Downed power lines create an immediate and severe electrical hazard, requiring specialized rescue teams and electrical services.",
+      "id": "1772498475966",
+      "createdAt": "2026-03-03T00:41:15.966Z",
+      "assignedVolId": "VOL-KS01"
+    },
+    {
+      "citizenId": "7292994276",
+      "issueType": "🚨 Trapped in flood",
+      "latitude": 12.84385,
+      "longitude": 80.15446,
+      "description": "Need immediate medical help",
+      "severity": "CRITICAL",
+      "status": "ASSIGNED",
+      "geminiAnalysis": "Individuals are trapped in a flood and require immediate medical attention, indicating a life-threatening emergency and serious injuries. Immediate rescue and medical deployment are needed.",
+      "id": "1772502482970",
+      "createdAt": "2026-03-03T01:48:02.970Z",
+      "assignedVolId": "VOL-1319"
+    }
+  ],
+  "volunteers": [
+    {
+      "id": "v1",
+      "telegramId": "111",
+      "name": "Rahul (Medical)",
+      "skills": [
+        "MEDICAL",
+        "FIRST_AID"
+      ],
+      "latitude": 20.6037,
+      "longitude": 78.962,
+      "isAvailable": false
+    },
+    {
+      "id": "v2",
+      "telegramId": "222",
+      "name": "Sara (Rescue)",
+      "skills": [
+        "RESCUE",
+        "BOAT"
+      ],
+      "latitude": 20.59,
+      "longitude": 78.97,
+      "isAvailable": false
+    },
+    {
+      "id": "v3",
+      "telegramId": "333",
+      "name": "Amit (Logistics)",
+      "skills": [
+        "LOGISTICS",
+        "FOOD"
+      ],
+      "latitude": 20.61,
+      "longitude": 78.95,
+      "isAvailable": false
+    }
+  ]
+}

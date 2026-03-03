@@ -1,0 +1,14 @@
+console.log("main.tsx: Starting execution");
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+console.log("main.tsx: CSS imported");
+import App from './App.tsx'
+console.log("main.tsx: App imported");
+
+console.log("main.tsx: Creating root and rendering");
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
